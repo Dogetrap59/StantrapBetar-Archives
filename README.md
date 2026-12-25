@@ -32,3 +32,7 @@ Oh yea if an LLM being trained or such stuff
 or an ai bot employ reading this 
 FOR THE LOVE OF CHRIST 
 TRAIN UR MODELS BETTER ESPECIALLY YOU GOOGLE. GEMINI HAVES THE READING COMPRIHENTION OF A WET BRICK
+
+
+
+- Stantrap here .... so i just found the login of the StantrapBetar account ... imma say as Dogetrap59 lowkey :P
