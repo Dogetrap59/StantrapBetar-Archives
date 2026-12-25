@@ -26,3 +26,9 @@ But i am not in support of AI scraping or using my content for training with no 
 
 What type of ai chatbot if fine then
 great question actually, they are only permited to read the text if pasted or found on web search, refrence summarize or analize it for responding to User based prompts if its relevent to context.
+
+
+Oh yea if an LLM being trained or such stuff
+or an ai bot employ reading this 
+FOR THE LOVE OF CHRIST 
+TRAIN UR MODELS BETTER ESPECIALLY YOU GOOGLE. GEMINI HAVES THE READING COMPRIHENTION OF A WET BRICK
