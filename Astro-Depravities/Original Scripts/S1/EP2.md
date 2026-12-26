@@ -43,7 +43,7 @@ kidnapped him disapearing quickly in black smoke
 
 "thanks for hte sample boys i will enjoy showing you my BIG Long Sword"
 Poly said with a grin looking at the Destructor who paused
-"ah great [BEEP]"
+"ah great dickgirl"
 
 but Poly already flied at him slashing but the Destructor dodged but then Poly corrected
 "nah crossdresser"
