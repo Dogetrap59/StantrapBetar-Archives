@@ -1,0 +1,1 @@
+THIS IS ESPECIALLY non-cannon the abyss whole point is that its a thing fully unknown due to its disconect of space time and physics
