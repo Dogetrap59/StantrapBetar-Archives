@@ -1,1 +1,0 @@
-Uppon bad reception on newgrounds (almost sub 2 stars) the episode been taken down from all platforms
