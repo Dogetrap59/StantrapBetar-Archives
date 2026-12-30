@@ -1,6 +1,1362 @@
-no fuck this shit im not even gonna bother i overbit it 
+no fuck this shit im not even gonna bother i overbit it (not really overbit ai is useless and this requires so much specific code only a person can make)
 
 
 
 this is original concept of it 
 i wont evne bother retyping everything here a dump of the entire thing everything i planned FUCK FUCK FUCKITY FUCK FUCK FUCK
+
+
+chatgbt update thsi fucking thing 
+---
+You're right. You gave me that disclaimer as context, not as permission to plaster it throughout the actual project summary. I overexplained it and ruined the presentation.
+
+Here's the correction: **the Primordials' computer interference is described directly, without telling the reader whether it's real, fake, simulated, or harmless.** The disclaimer stays out of the project document.
+
+# VN3 — TRIFECTA-GOD META HUB
+
+## Consolidated Concept, Narrative, Technical Architecture and Undertale Integration Specification
+
+---
+
+# 1. PROJECT IDENTITY
+
+VN3 is the third visual novel in a trilogy built around meta-fiction, exaggerated fictional power, fourth-wall interactions and the relationship between fictional entities and the player's actual gaming environment.
+
+Its central character is Trifecta-God.
+
+VN3 functions as several things simultaneously:
+
+- A visual novel.
+- A central launcher for VN1 and VN2.
+- An external-game launcher.
+- A game-library detection system.
+- A game-specific automation framework.
+- A narrative environment in which fictional entities interfere with the visual novel itself.
+- A psychological-horror experience involving increasingly severe interference with the player's computer.
+
+The central premise has two connected sides:
+
+**The ordinary premise:** Trifecta-God wants to use the player's computer to play games while the player watches.
+
+**The actual narrative conflict:** The Primordials are becoming increasingly hostile toward the visual novels and want to terminate the third installment. Trifecta-God is the primary entity preventing the player from being subjected to their interference.
+
+The project deliberately escalates the concept of a meta visual novel beyond dialogue acknowledging the player.
+
+The visual novel itself becomes the battlefield.
+
+# 2. THE THREE VISUAL NOVELS
+
+## VN1 — MetaExposition
+
+The original Easter-egg visual novel.
+
+Existing functionality must remain intact:
+
+- Existing dialogue.
+- Existing Easter eggs.
+- Existing detection systems.
+- External-game references.
+- Fourth-wall interactions.
+- Crash mechanics.
+- Meta-exposition systems.
+
+## VN2 — Eternal Visual Novel
+
+The principal visual novel.
+
+Existing functionality must remain intact:
+
+- Room system.
+- Character interactions.
+- Random encounters.
+- Undertale integration.
+- Safe Room.
+- Laptop interaction.
+- Ability to launch VN1 as an independent game process.
+
+## VN3 — Trifecta-God Meta Hub
+
+The third visual novel and central integration project.
+
+Its responsibilities include:
+
+- Launching VN1 and VN2.
+- External-game detection.
+- Game selection.
+- Permission management.
+- External-game launching.
+- Game-specific automation.
+- Session monitoring.
+- Returning to VN3 after external sessions.
+- Presenting Trifecta-God's commentary.
+- Presenting the Primordials' interference.
+- Managing the narrative endings and progression flags.
+
+All three visual novels remain separate projects, with independent scripts and save systems.
+
+# 3. THE ACTUAL VN3 META-HORROR PLOT
+
+## 3.1 The Primordials
+
+The Primordials are the principal antagonistic force.
+
+They are not simply characters who dislike the player.
+
+They are entities that can interfere with the underlying construction of the visual novel.
+
+Their hostility manifests through:
+
+- Deleting character sprites.
+- Destroying visual assets.
+- Rewriting code.
+- Altering narrative elements.
+- Sending malicious data.
+- Attempting to terminate the visual novel.
+- Attempting to rewrite the player's environment.
+
+They are becoming sick of the visual novels and want to end the third installment.
+
+Their actions are persistent throughout multiple endings.
+
+They are sufficiently powerful that the visual novel requires an elaborate system to maintain its integrity.
+
+## 3.2 The Sprite and Code Backup System
+
+Every sprite is supposed to have an online backup.
+
+The reason is that the Primordials continually delete and interfere with visual assets.
+
+The narrative presentation is that Ren'Py must repeatedly retrieve:
+
+- Replacement code files.
+- Replacement images.
+- Other missing visual-novel resources.
+
+The game also uses a persistent backup mechanism.
+
+The Primordials can send virus-like data in literal `.txt` files.
+
+These are not merely warnings or dialogue describing interference. They are presented as actual text files containing apparent code.
+
+Some files display code that appears capable of shutting down the computer.
+
+The game presents these events using Windows-error-style interfaces.
+
+Trifecta-God eventually intervenes.
+
+## 3.3 Why Trifecta-God Matters
+
+Trifecta-God is effectively the entity protecting the player's environment from the Primordials.
+
+He is powerful, but his role is not simply to demonstrate omnipotence.
+
+He is there to prevent the Primordials from taking control.
+
+His presence also provides the main comedic contrast:
+
+The Primordials are attempting to destroy a visual novel through increasingly ridiculous metaphysical interference.
+
+Trifecta-God just wants to sit in his room and play games.
+
+## 3.4 Trifecta-God's Limited Normal Presence
+
+Trifecta-God's normal physical presence is restricted to the dedicated Trifecta Room.
+
+He does not constantly accompany the player throughout the visual novel.
+
+He is primarily found chilling in his room, asking to use the player's computer and offering to play games while the player watches.
+
+This is an intentional contrast with the Primordials' increasingly hostile presence.
+
+# 4. COMPUTER-LEVEL HORROR
+
+VN3 increasingly presents the impression that the Primordials can interfere with the player's operating system.
+
+The intended presentation includes:
+
+- Windows-style error messages.
+- Desktop messages.
+- Process failures.
+- System shutdown sequences.
+- File deletion.
+- Security warnings.
+- Virtual-machine interference.
+- Malicious code appearing in text files.
+- Visual-novel interface destruction.
+
+The Primordials' actions become increasingly invasive as the narrative progresses.
+
+## 4.1 The Virtual Machine Sequence
+
+One of the most elaborate Primordial sequences involves an attempt to execute destructive Python code.
+
+The sequence is:
+
+1. A Primordial attempts to initiate the attack.
+2. A Windows virtual-machine interface opens.
+3. The code installs itself inside the virtual machine.
+4. The Primordial attempts to activate its destructive code.
+5. Trifecta-God attempts to interfere.
+6. He detects the virtual-machine environment.
+7. He becomes visible within the environment.
+8. He attempts to locate the source of the connection.
+9. He attempts to reach the original environment through the network connection.
+10. Windows Security-style confirmation messages appear on the main desktop.
+11. The visual novel deletes itself and refuses further operation in the virtual-machine environment.
+
+The later specification also describes Trifecta-God attempting to destroy the virtual machine from inside it or escape it.
+
+He becomes increasingly annoyed and begins visually breaking the visual-novel interface itself.
+
+The borders are broken before the virtual machine crashes.
+
+## 4.2 The Post-Deletion Message
+
+After the visual novel's deletion sequence, one `.txt` file titled:
+
+`from trifecta-god`
+
+is left behind.
+
+Its intended message is:
+
+> be greatful the snapshot code is written by chatbgt and hus guidelines prevent him from generating outright maware virus trying to escape virtual machine\
+> what snapshot you think this js the real cast no ofc this is but a prerecorded snapshot displaying less than 0℅ of our total power\
+> reminder a snapshot of a copy of a visual novel you have not original
+
+The message reinforces the distinction between the apparent power of the fictional entities and the limited nature of the snapshot.
+
+# 5. CHARACTER SCRIPT PROTECTION
+
+The Primordials and Trifecta-God each have dedicated script files.
+
+Their personalities are intended to be resistant to player modification.
+
+## 5.1 Protected Character Files
+
+An attempt to alter a protected character's script causes the character to revert to its original state.
+
+The intended explanation is that each character has multiple backups:
+
+- Hidden backups throughout VN3.
+- Additional backups hosted on GitHub.
+- Restoration copies available to the visual novel.
+
+If a required character file is missing when the game starts, the character notices.
+
+They become angry and restore their original script.
+
+## 5.2 Consequences
+
+The consequences vary depending on which character or ending is involved.
+
+The Primordials can damage game saves as part of their retaliation.
+
+The consequences described include different scopes of damage:
+
+- Individual game-save interference.
+- Multiple-game save interference.
+- Attempted mass deletion.
+- System-level interference.
+
+Trifecta-God intervenes in the more extreme cases.
+
+# 6. VN3'S SELF-RECONSTRUCTION AND BRIDGE SYSTEM
+
+The visual novel is described as being constructed around one primary `script.rpy` file.
+
+This root script carries instructions for obtaining and setting up the remaining project code.
+
+The intended structure is:
+
+- Main `script.rpy`.
+- Downloadable additional code.
+- Downloadable images.
+- Supporting character scripts.
+- External-project integration code.
+- Backup and restoration mechanisms.
+
+The main script is the surviving entry point when the visual novel undergoes its apparent destruction.
+
+It knows where the remaining code is hosted, how to retrieve it, and how the different parts of the project fit together.
+
+## 6.1 VN1 and VN2 Bridges
+
+VN3 has bridges to the other two visual novels.
+
+The global bridge state controls whether those projects can be accessed.
+
+If the bridge is broken:
+
+1. The global flag changes.
+2. The root script records that state.
+3. VN3 stops attempting to retrieve the corresponding external game code.
+4. The broken bridge remains unavailable.
+
+The visual novel therefore cannot simply redownload the missing content and pretend nothing happened.
+
+## 6.2 Global Crash Flag
+
+A global crash-related flag controls the destructive progression.
+
+It is connected to the visual novel's ability to maintain access to the other two projects.
+
+The flag can trigger the deletion of bridge-related code and prevent further downloads.
+
+The exact internal flag format and save persistence are not yet specified.
+
+# 7. THE SAFE ROOMS AND CONSTANT ROOMS
+
+There are six persistent rooms described as having related or effectively identical structural code.
+
+The Safe Room is based on VN2's existing code.
+
+It is also the primary location from which Trifecta-God offers to play games.
+
+Other named branches include:
+
+- Safer Reality 1.
+- Safer Reality 2.
+
+These rooms are intended to behave as persistent narrative locations rather than ordinary disposable scenes.
+
+They provide an important contrast to the Primordials' interference.
+
+Even as the main visual novel becomes unstable, these protected locations provide a connection to Trifecta-God.
+
+The complete identities of all six rooms have not yet been specified.
+
+# 8. THE ESCALATING CRASH-PROBABILITY MECHANIC
+
+The main visual novel becomes increasingly vulnerable to a forced crash as its active duration increases.
+
+The initially described probability is:
+
+`1 in 1,000,000`
+
+The chance increases over time.
+
+The supplied scaling rules are:
+
+- Every minute increases the crash chance by 50%.
+- By one hour, the system is actively increasing the chance by one per second.
+
+The precise mathematical interpretation of these rules is not yet defined.
+
+This is a narrative escalation mechanic representing the Primordials' increasing ability to destabilize the visual novel.
+
+# 9. ENDINGS AND MAJOR OUTCOMES
+
+VN3 contains multiple endings.
+
+The supplied ending names are:
+
+1. Fired Ending.
+2. Prompted Ending.
+3. Arrested Ending.
+4. Oroborus Ending.
+5. Monica Ending.
+6. Dead Ending.
+7. Jesus Christ Ending.
+8. Vegas.
+
+These are additional named endings whose exact triggers and complete scenes have not yet been specified.
+
+There is also a separate collection of Primordial-related outcomes.
+
+## 9.1 The End Outcome
+
+The Primordial attempts to erase game saves.
+
+The targeted sequence includes:
+
+- Deltarune.
+- Undertale.
+- Baldi's Basics.
+- The FNAF games.
+- DDLC.
+- Umineko games.
+
+The attack would then continue toward the DOOM games.
+
+Trifecta-God interrupts the process before it reaches that point and restores the affected files.
+
+Deltarune remains excluded from the VN3 game library. Its appearance here is part of the threatened-save-destruction scenario, not an integration.
+
+## 9.2 Omnipotence Outcome
+
+The Primordial attempts a zip bomb.
+
+Trifecta-God forcefully interrupts the sequence before it proceeds.
+
+## 9.3 Omnipresence Outcome
+
+Trifecta-God appears to lock the computer using a sleep-mode-style effect.
+
+A desktop text file appears with the intended message:
+
+> her thing is omnipresence had to lock ur pc to capture the virus moment
+
+## 9.4 Omniscience Outcome
+
+Trifecta-God does not initially speak.
+
+Instead:
+
+- The game appears unavailable for five real-life minutes.
+- It appears to be running in the background.
+- A text file appears on the desktop.
+- The game then reopens.
+
+The message is:
+
+> she tried to rewrite pc code i fixed it.
+
+## 9.5 Creation Outcome
+
+Creation is described as being the same as Henry I.
+
+The precise scene and relationship between these two outcomes remain to be established.
+
+## 9.6 Trifecta-God Outcome
+
+Trifecta-God detects certain active applications:
+
+- OBS.
+- Other active recording applications.
+- Blender while rendering.
+- Source Filmmaker while rendering.
+
+He reacts by saying:
+
+> jackass
+
+## 9.7 Henry Outcome
+
+Henry is explicitly described as being associated with the end.
+
+The precise relationship between Henry, Creation and the remaining ending branches still requires documentation.
+
+# 10. CHARACTER PERSONALITY REWRITES
+
+The project also includes six rewrites of established personalities.
+
+These are separate from the ordinary ending list.
+
+Their purpose, names and individual differences have not yet been fully documented.
+
+They should remain separate from the character-file restoration system: one concerns the intended narrative personality variants, while the other concerns protection against unwanted alterations.
+
+# 11. THE TRIFECTA-GOD ROOM
+
+The Trifecta Room is the main safe location associated with Trifecta-God.
+
+It is based on the Safe Room structure from VN2.
+
+## 11.1 Room Environment
+
+Until proper sprites and backgrounds are created, the room primarily uses a placeholder background.
+
+Placeholder:
+
+`so_whats_your_deal_anomaly_by_realstantrapbetar_dmz71zf-pre.jpg111.jpg`
+
+The image is described as having an approximately 16:1 aspect ratio.
+
+The visual style should initially retain the existing VN2 Safe Room presentation.
+
+## 11.2 Dialogue Presentation
+
+The room borrows the Undertale-style dialogue presentation from VN2:
+
+- Purple dialogue.
+- Shaky text effect.
+- Existing room structure.
+- Placeholder environment until proper assets are ready.
+
+The supplied Trifecta-God dialogue is:
+
+> Its a bright new save, how about you take it as a way to shine.\
+> spend all your time and stars might aline when your come in here.\
+> but be careful what save you get after all\
+> since u know primordials being bitchy\
+> so make sure you take a responcability\
+> for what ever damages on your pc will be brought\
+> now lets leave the demons to there demons\
+> and lets enjoy the quite time you might not get again\
+> so how about pick a game\
+> and lets play\
+> you might wonder how\
+> you might wonder what\
+> what games\
+> simple i detect em this is nothing but an laybirmt of same eternal cycle\
+> of snapshots constantly chasing cries of tamptrumpt\
+> yet out of reach you will never find it\
+> dont you see this is where the trilogy ends\
+> now great we got so many games\
+> we can play\
+> all these games\
+> in one library and this gift we will enjoy\
+> so come pick one\
+> pvz, doom any exept dark agens onwards,\
+> so many games to be complete\
+> watch what this omnipotent snapshot can doooooo\
+> now watch me make you enjoy the show
+
+The dialogue should preserve Trifecta-God's deliberately casual and increasingly self-aware personality.
+
+# 12. THE ORIGINAL GAME-INTEGRATION CONCEPT
+
+The original VN3 design included a substantially larger game-integration library.
+
+This remains part of the project's historical technical scope, although the later Undertale-first plan narrows the immediate implementation considerably.
+
+The general framework is:
+
+1. Player chooses a game.
+2. VN3 detects its installation and version.
+3. VN3 checks permissions.
+4. VN3 launches the original installed game.
+5. The corresponding dedicated controller activates.
+6. The controller reads relevant game state.
+7. It performs the assigned activity.
+8. It verifies completion.
+9. VN3 resumes control of the narrative.
+10. Trifecta-God provides commentary.
+
+Every game receives a dedicated adapter.
+
+There is no universal game-playing AI.
+
+## 12.1 Original Broad Game Library
+
+### Meta and visual-novel integrations
+
+- Doki Doki Literature Club.
+
+### DOOM
+
+- DOOM (1993).
+- DOOM II.
+- DOOM 3.
+- DOOM 64.
+- DOOM (2016).
+- DOOM Eternal.
+- DOOM: The Dark Ages.
+
+### Other games
+
+- Undertale.
+- Plants vs. Zombies.
+- Minecraft.
+- Hello Neighbor.
+- Resident Evil 4 Remake.
+- Cult of the Lamb.
+- Baldi's Basics.
+- R.E.P.O.
+
+### Five Nights at Freddy's
+
+- FNAF 1.
+- FNAF 2.
+- FNAF 3.
+- FNAF 4.
+- Sister Location.
+- Freddy Fazbear's Pizzeria Simulator.
+- Ultimate Custom Night.
+
+Deltarune is entirely excluded from the integration library.
+
+# 13. GAME-SPECIFIC OBJECTIVES FROM THE ORIGINAL PLAN
+
+## 13.1 DOOM — Seven Dedicated Controllers
+
+Each game has its own controller.
+
+The intended objectives include autonomous progression through the relevant campaigns using game-specific state inspection and navigation.
+
+The adapters must account for the differences between the individual games and their engines.
+
+DOOM Eternal alone receives DLC detection:
+
+- The Ancient Gods — Part One.
+- The Ancient Gods — Part Two.
+
+VN3 must distinguish installed DLC from merely owned DLC.
+
+## 13.2 Undertale — Save-Aware Route Automation
+
+Undertale is the current primary development focus.
+
+Its intended automation includes both:
+
+- True Pacifist.
+- Genocide.
+
+The controller identifies the current route, progression, relevant save information and available gameplay state.
+
+It must handle dialogue, encounters, interactions, puzzles and progression.
+
+Unexpected closure must be recoverable using the last successfully saved progression.
+
+## 13.3 Plants vs. Zombies
+
+The original implementation goal is deterministic, game-specific placement manipulation.
+
+The intended formation is:
+
+1. Two back rows of Sunflowers.
+2. Two Peashooter rows.
+3. Replace the Peashooters with Repeaters.
+4. Upgrade the Repeaters to Gatling Peas.
+5. Establish the additional upgraded formation.
+
+Environmental detection includes graves, coins, pools, ice, roofs and Doom-Shroom craters.
+
+The version must be identified before any version-specific runtime access is attempted.
+
+## 13.4 Minecraft
+
+The deliberately simple objective is:
+
+1. Launch Minecraft.
+2. Enter Singleplayer.
+3. Select a Survival world.
+4. Gather 64 dirt blocks.
+5. Construct the intended dirt sculpture.
+6. Exit.
+7. Return to VN3.
+
+The exact Minecraft edition must be identified.
+
+## 13.5 Hello Neighbor
+
+Initial functionality:
+
+- Installation detection.
+- Game selection.
+- External launching.
+- Process monitoring.
+- Returning to VN3.
+
+The autonomous completion objective remains unspecified.
+
+No completion algorithm should be invented until one is defined.
+
+## 13.6 Five Nights at Freddy's
+
+All seven games receive separate controllers.
+
+The original completion objectives are:
+
+| Game                  | Objective                                                                     |
+| --------------------- | ----------------------------------------------------------------------------- |
+| FNAF 1                | Complete Nights 1–6, unlock Custom Night and complete 4/20.                   |
+| FNAF 2                | Complete Nights 1–6 and the hardest available Custom Night challenge.         |
+| FNAF 3                | Complete Nights 1–6, Nightmare and Aggressive Nightmare.                      |
+| FNAF 4                | Complete Nights 1–6, Nightmare progression and the hardest Night 8 challenge. |
+| Sister Location       | Complete the main story.                                                      |
+| Pizzeria Simulator    | Complete the intended full progression and True Ending.                       |
+| Ultimate Custom Night | Cheat-driven completion of the 50/20 challenge.                               |
+
+Controllers inspect each game's relevant runtime state and use individual response strategies.
+
+Ultimate Custom Night deliberately uses runtime manipulation rather than legitimate survival.
+
+## 13.7 Resident Evil 4 Remake
+
+The intended configuration is:
+
+- Infinite ammunition.
+- Infinite Primal Knife durability.
+
+The main campaign should be completed using an overwhelmingly knife-focused combat configuration, with the starting pistol available for enemies unsuitable for the knife.
+
+The original design excludes installing REFramework into the game directory.
+
+## 13.8 Cult of the Lamb
+
+The intended overpowered progression includes:
+
+- Teleportation between rooms.
+- Rapid enemy elimination.
+- Skipping unnecessary room progression.
+- Creating immortal followers.
+- Building a follower army.
+- Reaching the final Narinder confrontation.
+
+The intention is to defeat Narinder using the deliberately overpowered follower setup.
+
+## 13.9 Baldi's Basics
+
+The intended progression is:
+
+1. Detect notebooks.
+2. Determine a route.
+3. Navigate toward the notebooks.
+4. Detect Baldi.
+5. Use BSODA-based obstruction removal when necessary.
+6. Continue collecting notebooks.
+7. Locate the exit.
+8. Finish the objective.
+
+The exact installed edition must be identified.
+
+## 13.10 R.E.P.O.
+
+The extraction controller has a particularly specific requirement:
+
+**Trifecta-God teleports himself to the active extraction point first. The valuables then teleport to his location.**
+
+It must inspect:
+
+- Active extraction point.
+- Current quota.
+- Extraction counter.
+- Available valuables.
+- Individual valuable values.
+
+For a non-final extraction, it selects the smallest available set of valuables whose combined value reaches or exceeds the current quota.
+
+It then completes the extraction, identifies the next active point and repeats.
+
+For the final extraction, it teleports every remaining valuable to Trifecta-God.
+
+It must account for Tax Return money bags and recognize the actual extraction count rather than hardcoding a fixed number of extraction points.
+
+Monster removal is intended only when necessary to complete the routine.
+
+The initial implementation should target single-player or a controlled private host session.
+
+# 14. THE LATER, NARROWER GAME SELECTOR
+
+The subsequent Trifecta-God script provides a more limited player-facing game menu.
+
+Its actual listed options are:
+
+- Undertale.
+- PVZ.
+- DOOM 2016.
+- DOOM Eternal.
+- DOOM Eternal DLC 1.
+- DOOM Eternal DLC 2.
+- Hello Neighbor.
+- R.E.P.O.
+- FNAF 1.
+- FNAF 2.
+- FNAF 3.
+- FNAF 4.
+- FNAF Sister Location.
+- FNAF Pizza Sim.
+- FNAF Ultimate Custom Night.
+- Baldi's Basics.
+
+The later dialogue also references DOOM games while excluding The Dark Ages onwards.
+
+The original broad library and this narrower menu should therefore be treated as two different planning stages.
+
+The broad library is the historical wishlist.
+
+The later menu is the more concrete Trifecta-God room selection design.
+
+# 15. THE IMPORTANT CHANGE: UNDERTALE MUST COME FIRST
+
+The most significant change in the latest specification is that Undertale takes priority over all other external-game integrations.
+
+The later narrative introduces a permanent progression lock.
+
+## 15.1 Attempting Another Game Before Undertale
+
+When the player attempts to choose another supported title before Undertale has been completed, Trifecta-God says:
+
+> hey i see u got undertale why not try it before i perma flag this...
+
+This is a deliberate attempt to steer the player toward Undertale.
+
+## 15.2 Player Does Not Have Undertale
+
+If Undertale is not installed, Trifecta-God becomes burned out.
+
+His response is:
+
+> ... actually.
+
+Followed by:
+
+> never mind
+
+The visual novel then forcefully crashes and sets a permanent progression flag.
+
+## 15.3 After Both Undertale Routes
+
+After the True Pacifist and Genocide routes have both been completed, Trifecta-God becomes unwilling to continue writing and implementing additional integrations.
+
+He says:
+
+> .... actually nvm... dont feel like writing more dialog or forcing chatgbt to generate game code
+
+Then:
+
+> dont feel like it anymore.
+
+He force-closes the visual novel.
+
+A permanent global flag is set.
+
+Afterwards:
+
+- Other game integrations are no longer available.
+- Trifecta-God's optional dialogue becomes unavailable.
+- The special Safe Room presence becomes inaccessible.
+- The room becomes broken and inaccessible.
+- The remaining content consists of the available endings.
+
+This means the enormous original game library is not necessarily intended to be fully experienced in one completed playthrough.
+
+The later narrative explicitly prevents continued access after the Undertale milestone.
+
+# 16. THE UNDERTALE-FIRST IMPLEMENTATION
+
+The latest concrete development request is to focus exclusively on Undertale.
+
+No gameplay code should be written before the route flags, gameplay states, interactions and required progression have been planned.
+
+The immediate task is specification, not coding.
+
+## 16.1 Ren'Py or Ordinary Python?
+
+The project uses Ren'Py, with embedded Python.
+
+The intended separation is:
+
+**Ren'Py:**
+
+- Displays Trifecta-God's room.
+- Displays dialogue.
+- Presents the Undertale route menu.
+- Maintains VN3 narrative flags.
+- Displays Windows-style notifications.
+- Remains active throughout the external game session.
+
+**Python:**
+
+- Launches Undertale.
+- Monitors the process.
+- Identifies relevant game states.
+- Inspects appropriate save information.
+- Communicates with the game-specific controller.
+- Performs the assigned automation.
+- Reports state changes to Ren'Py.
+
+The important requirement is that VN3 stays active while Undertale is running.
+
+It must not simply launch Undertale, wait until it closes and then inspect the result.
+
+It is intended to maintain continuous awareness of the session.
+
+## 16.2 Route Selection
+
+At the beginning of Undertale automation, the player receives:
+
+**Option 1: Geno**
+
+**Option 2: Paci**
+
+**Option 3: RNG**
+
+Responses:
+
+Geno:
+
+> ofc no suprise
+
+Paci:
+
+> enirely expected
+
+RNG:
+
+> then il randomly pick it
+
+The RNG option randomly chooses the route.
+
+After choosing, the game-launching and automation process begins.
+
+## 16.3 Required Runtime States
+
+The controller needs to identify at least:
+
+1. Whether Undertale is in a fight.
+2. Whether the fight is currently in the dodging section or the action-selection section.
+3. Whether a menu is active.
+4. Whether the selected route is Genocide or Pacifist.
+5. Current progression.
+6. Relevant dialogue and event flags.
+7. Whether a puzzle or scripted interaction is active.
+8. Whether the game has unexpectedly closed.
+
+The automation should not assume that every screen represents ordinary gameplay.
+
+It must distinguish between the different types of game state.
+
+## 16.4 Route-Specific Behaviour
+
+### Genocide
+
+The controller should:
+
+- Choose Fight.
+- Evaluate the attack timing.
+- Attack when the timing is appropriate.
+- Continue the required route progression.
+
+### True Pacifist
+
+The controller should:
+
+- Select Act.
+- Choose the appropriate interactions.
+- Select the exact actions needed to pacify enemies.
+- Continue the required progression without accidentally killing enemies.
+
+### Dodging
+
+The intended system should understand:
+
+- Soul position.
+- Attack patterns.
+- Relevant hitboxes.
+- Blue attacks.
+- Orange attacks.
+- Suitable movement and positioning.
+
+The goal is to achieve highly reliable dodging.
+
+### Puzzles
+
+The controller should identify the necessary interactions for each puzzle.
+
+Certain unnecessary puzzle sequences are intended to be skipped through game-specific progression handling.
+
+For example, the Hotland Pacifist route can skip unnecessary room progression and move to an important story location shortly before the Mettaton trigger.
+
+Required story minigames still need to be completed.
+
+This is not intended to be a universal teleport-everywhere macro. It is a progression-aware system.
+
+## 16.5 Dialogue Skipping
+
+When dialogue appears:
+
+- Activate the appropriate skip behaviour.
+- Allow the text to load.
+- Wait approximately three seconds.
+- Continue.
+
+The controller should recognize when it is interacting with text rather than ordinary combat or menu gameplay.
+
+## 16.6 Save Preparation
+
+Before the Undertale session begins, VN3 requires special save-handling preparation.
+
+The original specification says the relevant existing save files should be backed up and cleared so Trifecta-God can have his own run.
+
+The essential requirements are:
+
+- Back up the existing save information.
+- Preserve the original player's progress.
+- Use an isolated run for Trifecta-God.
+- Avoid overwriting unrelated save data.
+- Restore the previous state where appropriate.
+
+The original save data must remain recoverable.
+
+# 17. UNDERTALE'S NAME SELECTION
+
+When the game reaches the character-name screen, Trifecta-God attempts to enter:
+
+`Stantrap`
+
+When the character limit prevents him from entering the complete name, he sends:
+
+> i dont remember permiting that
+
+He then presses OK to accept the available name.
+
+When the game loads and the Golden Flower appears, Trifecta-God checks whether the name is actually `Stantrap`.
+
+If successful:
+
+> great
+
+If unsuccessful:
+
+> jackass
+
+He then performs the specified name correction to:
+
+`gaster`
+
+The game is relaunched or resumed as appropriate.
+
+# 18. TRUE PACIFIST NOTIFICATION CHRONOLOGY
+
+The following sequence contains Trifecta-God's supplied commentary.
+
+These notifications are intended to appear as external Windows-style messages rather than ordinary visual-novel dialogue.
+
+## 18.1 Opening and Flowey
+
+When Flowey is reached:
+
+> janora
+
+Then:
+
+> why the jolly green fuck i said that
+
+Additional notification:
+
+> FUCK!
+
+## 18.2 Toriel
+
+Upon reaching Toriel:
+
+> i wonder why peaple constantly call her a milf if you do
+
+Then the supplied external reference:
+
+`https://rule34.xxx/index.php?page=post&s=list&tags=toriel+`
+
+This is intended as an intentionally inappropriate fourth-wall joke.
+
+## 18.3 Midway Commentary
+
+At a later point, Trifecta-God sends:
+
+> ... should i be honest im starting to feel the vn stuff to die down i might actually slow down dialog because it becomes forced
+
+Followed by:
+
+> or stop speaking much entirely ... i played this game so many times
+
+This is an important characterization moment.
+
+He is not simply delivering jokes indefinitely.
+
+The novelty is beginning to wear off, and he is becoming tired of repeating the same game.
+
+## 18.4 Waterfall — After Sans's Grillby's Visit
+
+When the first save point after the Sans/Grillby's visit in Waterfall is reached:
+
+> ... i wonder if i should abuse my omnipotence
+
+## 18.5 Undyne's Cave
+
+Upon the specified save trigger near Undyne's cave, before the teleport to the Mystery Man room:
+
+> i remember having an gaster eske character existing somewhere in the narrative layer
+
+A second notification appears with an unknown source:
+
+> IM STILL HERE BOSS
+
+Trifecta-God then says:
+
+> go back to work
+
+He interacts with Mystery Man, makes him disappear, teleports back to the Undyne fight and continues the route.
+
+## 18.6 Omega Flowey Crash
+
+When Omega Flowey causes the expected crash:
+
+> ... bastard he will regreat that
+
+When the game is relaunched into the Omega Flowey fight, Trifecta-God attempts an extreme game-specific damage adjustment.
+
+The intended result is to defeat Omega Flowey in one attack.
+
+If successful, normal progression continues.
+
+If unsuccessful:
+
+> Son of a-
+
+He then completes the fight normally.
+
+The remaining True Pacifist progression continues through Asriel.
+
+# 19. GENOCIDE NOTIFICATION SPECIFICATION
+
+The Genocide notification plan is deliberately much shorter.
+
+The specified dialogue appears at the Sans fight.
+
+Trifecta-God says:
+
+> ... im bored... i been bored since true pacifist.... i beaten this game to many times.
+
+Follow-up notification:
+
+> i only get so creative
+
+These are the only specified Genocide notifications at present.
+
+This is an intentional contrast with the more elaborate True Pacifist notification sequence.
+
+Trifecta-God is already exhausted by the time the Genocide route reaches Sans.
+
+# 20. WINDOWS-STYLE NOTIFICATION SYSTEM
+
+All specifically supplied notification dialogue belongs to Trifecta-God unless another source is explicitly identified.
+
+The notification system is intended to:
+
+- Display Trifecta-God's comments outside the normal VN dialogue box.
+- Present certain events using Windows-like notification styling.
+- Trigger or accompany relevant narrative flags.
+- Display puzzle-related information when necessary.
+- Distinguish external commentary from ordinary Undertale dialogue.
+
+The Mystery Man notification is explicitly identified as coming from an unknown source.
+
+The exact implementation of the Windows notification interface remains to be determined.
+
+# 21. RETURNING TO VN3 AND PERMANENT FLAGS
+
+After both routes are complete:
+
+- True Pacifist is recorded as completed.
+- Genocide is recorded as completed.
+- The permanent Trifecta-God burnout flag activates.
+- Other external-game choices are disabled.
+- The Trifecta Room becomes unavailable.
+- Optional Trifecta-God dialogue is permanently disabled.
+- The game becomes restricted to the remaining ending content.
+
+The player is therefore not expected to continue using Trifecta-God as an endless game launcher.
+
+His participation has a deliberate endpoint.
+
+# 22. ORIGINAL TECHNICAL ARCHITECTURE
+
+## 22.1 Core Technology
+
+The project uses Ren'Py and its embedded Python environment.
+
+Custom VN3 automation remains inside the VN3 project.
+
+The original installed games remain separate.
+
+## 22.2 Ren'Py Responsibilities
+
+- Dialogue.
+- Character presentation.
+- Menus.
+- Room systems.
+- Game selection.
+- Permission management.
+- Narrative state.
+- Progression flags.
+- Notification scheduling.
+- External process orchestration.
+
+## 22.3 Python Responsibilities
+
+- Installation detection.
+- Game-version detection.
+- Process launching.
+- Process monitoring.
+- Save inspection.
+- State inspection.
+- Game-specific decision systems.
+- Automation.
+- Session recovery.
+
+## 22.4 Original-Game-Only Architecture
+
+The original project requires external games to remain their original installations.
+
+The original architecture excludes:
+
+- Replacing game executables.
+- Redistributing proprietary assets.
+- Installing game-specific mod loaders.
+- Repackaging games.
+- Requiring separate gameplay modifications.
+- Installing BepInEx, REFramework, Fabric or similar frameworks into the original game directories.
+
+Where possible, VN3 uses game-specific external inspection.
+
+However, not every game exposes enough information for reliable external control.
+
+When a title cannot be supported under the original-game-only requirement, the limitation must be documented instead of silently changing the architecture.
+
+## 22.5 Ren'Py Python Compatibility
+
+Ren'Py contains an embedded Python environment.
+
+External dependencies cannot automatically be assumed compatible.
+
+Any necessary dependencies must be verified against the Ren'Py environment and packaged with VN3 when appropriate.
+
+# 23. PERMISSION AND RECOVERY SYSTEM
+
+The original VN3 specification includes explicit permission categories.
+
+### Game detection
+
+Permission to locate and identify supported installations.
+
+### External launching
+
+Permission to launch the game selected by the player and monitor its process.
+
+### Save inspection
+
+Permission to read the save information necessary for the chosen integration.
+
+### Runtime inspection
+
+Permission to inspect relevant game-state information.
+
+### Runtime modification
+
+Permission to modify the specifically required game-state values.
+
+### Automation
+
+Permission to execute the selected game's dedicated routine.
+
+All permissions must be:
+
+- Explicitly granted.
+- Recorded.
+- Revocable.
+- Limited to the selected game.
+- Required before automation begins.
+
+VN3 must not access unrelated applications and files.
+
+Unexpected game termination should trigger recovery based on verified progression.
+
+It must not blindly overwrite existing save files or replay completed actions.
+
+The player must know when external inspection and automation are active.
+
+No security-software evasion or privilege bypass is intended.
+
+# 24. COPYRIGHT AND GAME INTEGRITY
+
+The player supplies the original installed games.
+
+VN3 contains its own integration code.
+
+The project does not distribute proprietary game files, commercial assets, game executables or copyrighted music.
+
+The original games should not require extra gameplay modifications or mod loaders.
+
+A technically impossible integration must be reported honestly rather than forcing a change to the original architecture.
+
+# 25. HISTORICAL DEVELOPMENT ORDER
+
+The original broad development roadmap was:
+
+1. VN3 hub interface.
+2. Permission system.
+3. Game-library detection.
+4. External process management.
+5. DDLC detection and launching.
+6. Minecraft automation.
+7. Plants vs. Zombies integration.
+8. Undertale save-aware automation.
+9. Older DOOM integrations.
+10. Newer DOOM controllers.
+11. FNAF 1.
+12. FNAF 2–6 and UCN.
+13. Resident Evil 4 Remake.
+14. Cult of the Lamb.
+15. Baldi's Basics.
+16. R.E.P.O.
+17. Hello Neighbor.
+18. Integration testing and recovery.
+
+This roadmap describes the original broad integration ambition.
+
+The latest development instruction supersedes its immediate priorities.
+
+**The actual next development task is to finish the Undertale specification before writing the controller.**
+
+# 26. IMPORTANT UNRESOLVED DESIGN DECISIONS
+
+The following details need further specification.
+
+### Undertale
+
+- Complete route-specific save flags.
+- Full True Pacifist progression requirements.
+- Full Genocide progression requirements.
+- Exact fight-state identification.
+- Exact menu-state identification.
+- Full interaction requirements for each encounter.
+- Puzzle-by-puzzle progression.
+- Dialogue skipping exceptions.
+- Required save points.
+- Recovery behaviour after each type of crash.
+- Exact point at which the two route-completion flags become permanent.
+- How to isolate Trifecta-God's save from the player's existing save.
+
+### Narrative
+
+- Identity of the six personality rewrites.
+- Exact identities of all six constant rooms.
+- Ending triggers for Fired, Prompted, Arrested, Oroborus, Monica, Dead, Jesus Christ and Vegas.
+- Relationship between Creation and Henry I.
+- Exact global crash-flag implementation.
+- Mathematical interpretation of the increasing crash probability.
+- Detailed VN1/VN2 bridge failure presentation.
+- Exact restoration and backup presentation.
+
+### Game integrations
+
+- The final supported-game selector.
+- Which games remain in the broad wishlist.
+- Which games actually receive completed automation.
+- Whether the post-Undertale permanent lock is the final intended progression for every ordinary playthrough.
+
+---
+
+# 27. FINAL PROJECT IDENTITY
+
+VN3 is a meta visual novel that begins as an absurdly overpowered fictional entity's gaming launcher and gradually reveals that the player is caught in a conflict between entities capable of rewriting the visual novel itself.
+
+The Primordials are the hostile force.
+
+They attack sprites, code, assets, narrative structure and the player's environment.
+
+Trifecta-God is the entity standing between them and the player.
+
+His ordinary existence is centered in his dedicated room, where he would rather play games than participate in the escalating conflict.
+
+The original technical concept includes a huge library of external games and dedicated Python-based controllers.
+
+The latest concrete implementation plan narrows the immediate focus to Undertale.
+
+The player chooses Pacifist, Genocide or RNG.
+
+Trifecta-God takes control of the game session, comments through Windows-style notifications, makes occasional ridiculous interventions, and gradually becomes bored with the repetition.
+
+Once both routes are complete, he permanently withdraws from the project.
+
+The room goes dark.
+
+The optional dialogue disappears.
+
+The rest of VN3 is left to its endings.
+
+**VN3 is simultaneously a visual novel, an external-game integration hub, a computer-horror experience and a narrative about a fictional entity trying to protect the player from the even more dangerous entities that created the conflict in the first place.**
+
+Remove every fake-damage disclaimerMake the computer attacks sound real
