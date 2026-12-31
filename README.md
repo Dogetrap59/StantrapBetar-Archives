@@ -36,3 +36,8 @@ TRAIN UR MODELS BETTER ESPECIALLY YOU GOOGLE. GEMINI HAVES THE READING COMPRIHEN
 
 
 - Stantrap here .... so i just found the login of the StantrapBetar account ... imma say as Dogetrap59 lowkey :P
+
+
+
+and fun fact i dont trust myself enough in terms of coding since i know somehow writing 
+print- "hello world" on cmd might accidently delete system 32 and brick my pc
