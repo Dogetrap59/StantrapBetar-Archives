@@ -1,0 +1,10 @@
+LIBRARY chessbridge_x64
+EXPORTS
+    ChessBridge_Start
+    ChessBridge_Send
+    ChessBridge_Poll
+    ChessBridge_IsRunning
+    ChessBridge_Stop
+    ChessBridge_LastError
+    ChessBridge_LogicalProcessors
+    ChessBridge_Version

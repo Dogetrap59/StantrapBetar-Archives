@@ -1,0 +1,32 @@
+name: Build ChessBridge x64
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'NativeBridge/**'
+      - '.github/workflows/build-chessbridge.yml'
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - name: Check out bridge source
+        uses: actions/checkout@v4
+
+      - name: Set up MSVC x64 environment
+        uses: ilammy/msvc-dev-cmd@v1
+        with:
+          arch: x64
+
+      - name: Build the native bridge
+        shell: cmd
+        working-directory: NativeBridge
+        run: build_bridge_x64.bat
+
+      - name: Upload compiled DLL
+        uses: actions/upload-artifact@v4
+        with:
+          name: chessbridge-x64
+          path: NativeBridge/chessbridge_x64.dll
+          if-no-files-found: error
